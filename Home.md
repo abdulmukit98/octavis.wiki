@@ -1,3 +1,4 @@
+* plot
 ```
 RGB
    red
@@ -11,8 +12,14 @@ CMYK
     black
 
 w - white
+```
 
-Transpose      .'
+
+* ops
+```
+Transpose                         .'
+Horizontal concatenation          [,] 
+Vertical concatenation            [;]
 ```
 
 
