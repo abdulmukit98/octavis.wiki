@@ -11,7 +11,10 @@ CMYK
     black
 
 w - white
+
+Transpose      .'
 ```
+
 
 
 
