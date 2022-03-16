@@ -20,6 +20,8 @@ w - white
 Transpose                         .'
 Horizontal concatenation          [,] 
 Vertical concatenation            [;]
+bitset         set bit
+
 ```
 
 
