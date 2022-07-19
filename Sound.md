@@ -26,3 +26,6 @@ plot(x)
 subplot(3,1,3)
 plot(z)
 ```
+
+
+### specgram
