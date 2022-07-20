@@ -22,3 +22,23 @@ syms z n
 iztrans(z/(z-2))
 
 ```
+
+<br><br>
+### Z_trans  Inverse_Z
+
+```
+% 10 terms
+n = 0 : 9;
+%%  U(n-2)  Unit step delayed signal
+u2 = [0 0 1 1 1 1 1 1 1 1];
+
+%% LHS
+xn = (n-2) .*  ((0.5) .^ (n-2))  .* cos( (pi/3)*(n-2) )   .* u2
+
+
+RHS
+b = [0  0    0    0.25  -0.5    0.0625 ];
+a = [1 -1  0.75  -0.25  0.0625   ];
+z = filter(b, a, [1 0 0 0 0 0 0 0 0 0])
+```
+
