@@ -48,10 +48,10 @@ z = filter(b, a, [1 0 0 0 0 0 0 0 0 0])
 
 ```
 
-zero = [1+2j; -j]
-pole = [1; 1-j; 5+5j]
-zplane(zero, pole);
-title("Pole/Zero Plot")
+    zero = [1+2j; -j]
+    pole = [1; 1-j; 5+5j]
+    zplane(zero, pole);
+    title("Pole/Zero Plot")
 
 
 ```
