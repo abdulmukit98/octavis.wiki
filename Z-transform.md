@@ -43,3 +43,16 @@ a = [1 -1  0.75  -0.25  0.0625   ];
 z = filter(b, a, [1 0 0 0 0 0 0 0 0 0])
 ```
 
+<br><br>
+### pole / zero
+
+```
+
+zero = [1+2j; -j]
+pole = [1; 1-j; 5+5j]
+zplane(zero, pole);
+title("Pole/Zero Plot")
+
+
+```
+
