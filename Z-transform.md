@@ -25,6 +25,7 @@ iztrans(z/(z-2))
 
 <br><br>
 ### Z_trans  Inverse_Z
+![image](https://user-images.githubusercontent.com/56398175/179925998-8b1597d3-ebbb-48de-a136-a8f6bca04bb4.png)
 
 ```
 % 10 terms
