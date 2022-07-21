@@ -70,3 +70,41 @@ plot(abs(y))
 grid on
 
 ```
+
+
+<br><br>
+
+### 3d plane
+
+```
+
+% DFT on 3d Rectangular plane 
+
+x = zeros(32)   % 32x32 matrix
+x(12:17) = ones(6,1)
+subplot(2,2,1)
+title("2D rectangular plane")
+mesh(x)
+
+x = fft(x)
+x = fftshift(x);
+subplot(2, 2, 2)
+mesh(abs(x))
+title("2D sinc in frequency domain")
+
+
+x = zeros(32);
+x(12:17, 12:17) = ones(6)
+subplot(2,2,3)
+mesh(x)
+title("3D rectangular pulse")
+
+
+x = fft2(x)
+x = fftshift(x)
+subplot(2,2,4)
+mesh(abs(x))
+title("3d sinc in freq domain")
+
+
+```
