@@ -1,3 +1,4 @@
+
 ```
 
 % Design a 10th order BP elliptic filter with passband 100 to 200
@@ -25,3 +26,9 @@ title("Frequency Response")
 
 
 ```
+
+
+![plot](https://user-images.githubusercontent.com/56398175/180652389-18347362-ec68-4408-a0a9-5971968802de.jpg)
+
+
+<br><br><br><br>
