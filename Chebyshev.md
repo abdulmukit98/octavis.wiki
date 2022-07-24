@@ -27,3 +27,8 @@ title("Frequency Response")f
 
 
 ```
+![plot](https://user-images.githubusercontent.com/56398175/180635535-9d8c23b9-4b40-48b2-a837-c005fd3ff2aa.jpg)
+![plot](https://user-images.githubusercontent.com/56398175/180635551-98c4a466-8873-4e55-b06e-428909ecb563.jpg)
+
+<br><br>
+
