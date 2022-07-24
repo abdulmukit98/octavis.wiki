@@ -15,3 +15,12 @@ freqz(b, a, 512, Fs)
 ![plot](https://user-images.githubusercontent.com/56398175/180653286-f6c036f2-8ca9-4f97-843c-b913eb812f9d.jpg)
 
 <br><br><br><br>
+
+
+### Notch Filter
+
+![image](https://user-images.githubusercontent.com/56398175/180653358-de2f5faa-7c7b-402a-ab88-f2eb4cc99289.png)
+
+
+
+<br><br><br><br>
