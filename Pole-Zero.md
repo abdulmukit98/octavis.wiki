@@ -22,5 +22,19 @@ freqz(b, a, 512, Fs)
 ![image](https://user-images.githubusercontent.com/56398175/180653400-41dfdb4c-a81d-45ba-8d9c-3e20c0e4fde3.png)
 
 
+```
+
+% Question 5 Notch Filter
+
+b = [1, 0, 1];
+a = [1, 0, -.877];    % negetive Demominator
+fs = 500;
+freqz(b,a,512,fs)
+
+
+```
+
+Band Reject Filter
+![plot](https://user-images.githubusercontent.com/56398175/180653638-b46866a5-fb74-4e7f-8733-5ff7b479aa96.jpg)
 
 <br><br><br><br>
