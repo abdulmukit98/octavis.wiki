@@ -4,6 +4,10 @@
 
 ```
 
+% Design a 10th order BP Chebyshev filter of type-1 with passband from 
+% 100 to 200 Hz and plot the impulse response and frequency response.
+% Cosider 25dB ripple in passband
+
 Fs = 1000;
 n = 10;
 wn = [100 200] / 500;
