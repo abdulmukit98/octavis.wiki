@@ -32,9 +32,9 @@ fs = 500;
 freqz(b,a,512,fs)
 
 
+Band Reject Filter
 ```
 
-Band Reject Filter
 ![plot](https://user-images.githubusercontent.com/56398175/180653638-b46866a5-fb74-4e7f-8733-5ff7b479aa96.jpg)
 
 <br><br><br><br>
