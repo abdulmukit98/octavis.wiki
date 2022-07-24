@@ -16,6 +16,12 @@ wn = [100 200] / 500;  % Fs/2
    
 figure(1)
 plot(t,y)
+grid on
+title("Impluse Response")
+
+figure(2)
+freqz(b,a, 512, Fs)
+title("Frequency Response")
 
 
 ```
