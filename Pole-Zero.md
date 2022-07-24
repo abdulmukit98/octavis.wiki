@@ -19,7 +19,7 @@ freqz(b, a, 512, Fs)
 
 ### Notch Filter
 
-![image](https://user-images.githubusercontent.com/56398175/180653358-de2f5faa-7c7b-402a-ab88-f2eb4cc99289.png)
+![image](https://user-images.githubusercontent.com/56398175/180653400-41dfdb4c-a81d-45ba-8d9c-3e20c0e4fde3.png)
 
 
 
